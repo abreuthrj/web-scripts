@@ -1,3 +1,12 @@
+// ==UserScript==
+// @name         Sinarm CAC
+// @namespace    sinarm-cac
+// @version      1.0.0
+// @description  Floating UI that groups processos by status, stores status locally, and shows change badge
+// @match        *://servicos.pf.gov.br/*
+// @grant        GM_notification
+// ==/UserScript==
+
 (() => {
   const ENDPOINT =
     "https://servicos.pf.gov.br/sisgcorpregistro/api/solicitacao-servico/listagem?page=0&size=20&sort=dtEntradaSolicitacaoSeg,ASC";
